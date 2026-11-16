@@ -1,18 +1,22 @@
 ---
 import BaseHead from "@/components/BaseHead.astro";
-import { META } from "@/constants/meta";
 import Layout from "@/layouts/Layout.astro";
 import { Main } from "@/ui/Main";
 ---
 
 <Layout>
-  <BaseHead title={META.TITLE} description={META.DESCRIPTION} robots="index,follow" slot="head" />
+  <BaseHead
+    title="Impressum – A3 Team"
+    description="Impressum und Anbieterkennzeichnung der A3 Team Website."
+    robots="index,follow"
+    slot="head"
+  />
   <Main>
     <section id="impressum" class="bg-back py-20 to-border min-h-screen flex px-10">
       <div class="max-w-prose mx-auto prose">
         <h1>Impressum</h1>
 
-        <h2>Angaben gemäß § 5 TMG:</h2>
+        <h2>Angaben gemäß § 5 DDG:</h2>
         <p>
           E-Mail:
           <a class="underline-offset-4" href="mailto:hello@a3-team.de">hello@a3-team.de</a>
@@ -36,12 +40,27 @@ import { Main } from "@/ui/Main";
           Telefon: +49 179 4254983<br />
         </p>
 
-        <h2>Haftungsausschluss:</h2>
+        <h2>Haftung für Inhalte:</h2>
         <p>
-          Die Informationen auf dieser Website dienen allgemeinen Informationszwecken und stellen keine
-          Rechtsberatung dar. Wir übernehmen keine Haftung für die Richtigkeit, Vollständigkeit und Aktualität
-          der bereitgestellten Informationen. Jegliche Handlung, die aufgrund der Informationen auf dieser
-          Website unternommen wird, liegt in der alleinigen Verantwortung des Nutzers.
+          Die Inhalte dieser Website wurden mit größtmöglicher Sorgfalt erstellt. Für die Richtigkeit,
+          Vollständigkeit und Aktualität der bereitgestellten Informationen übernehmen wir jedoch keine
+          Gewähr. Als Diensteanbieter sind wir für eigene Inhalte auf diesen Seiten nach den allgemeinen
+          Gesetzen verantwortlich.
+        </p>
+
+        <h2>Haftung für Links:</h2>
+        <p>
+          Diese Website enthält Links zu externen Websites Dritter. Für die Inhalte der verlinkten Seiten ist
+          stets der jeweilige Anbieter oder Betreiber verantwortlich. Wir übernehmen keine Gewähr für die
+          Inhalte externer Links. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links
+          umgehend entfernen.
+        </p>
+
+        <h2>Urheberrecht:</h2>
+        <p>
+          Alle Inhalte auf dieser Website (Texte, Bilder, Grafiken, Videos, usw.) unterliegen dem Urheberrecht
+          und anderen Gesetzen zum Schutz des geistigen Eigentums. Jegliche Nutzung oder Vervielfältigung ohne
+          unsere ausdrückliche Zustimmung ist untersagt.
         </p>
 
         <h2>Datenschutzerklärung:</h2>
@@ -51,24 +70,6 @@ import { Main } from "@/ui/Main";
             class="underline-offset-4"
             href="/datenschutz">Datenschutzerklärung</a
           >.
-        </p>
-
-        <h2>Urheberrecht:</h2>
-        <p>
-          Alle Inhalte auf dieser Website (Texte, Bilder, Grafiken, Videos, usw.) unterliegen dem Urheberrecht
-          und anderen Gesetzen zum Schutz des geistigen Eigentums. Jegliche Nutzung oder Vervielfältigung ohne
-          meine ausdrückliche Zustimmung ist untersagt.
-        </p>
-
-        <h2>Rechtliche Hinweise:</h2>
-        <p>
-          Diese Webseite enthält möglicherweise Links zu externen Websites Dritter. Für die Inhalte der
-          verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber verantwortlich. Wir übernehmen
-          keine Gewähr für die Inhalte externer Links. Bei Bekanntwerden von Rechtsverletzungen werden wir
-          derartige Links umgehend entfernen. Bitte beachten Sie, dass dies nur ein Beispiel ist und Sie das
-          Impressum entsprechend Ihren individuellen Anforderungen anpassen sollten. Es wird empfohlen,
-          rechtlichen Rat einzuholen, um sicherzustellen, dass Ihr Impressum den geltenden Gesetzen und
-          Vorschriften entspricht.
         </p>
       </div>
     </section>

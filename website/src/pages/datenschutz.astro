@@ -1,70 +1,124 @@
 ---
 import BaseHead from "@/components/BaseHead.astro";
-import { META } from "@/constants/meta";
 import Layout from "@/layouts/Layout.astro";
 import { Main } from "@/ui/Main";
 ---
 
 <Layout>
-  <BaseHead title={META.TITLE} description={META.DESCRIPTION} robots="index,follow" slot="head" />
+  <BaseHead
+    title="Datenschutzerklärung – A3 Team"
+    description="Datenschutzerklärung der A3 Team Website. Erfahre, wie wir mit deinen Daten umgehen."
+    robots="index,follow"
+    slot="head"
+  />
   <Main>
-    <section id="impressum" class="bg-back py-20 to-border min-h-screen flex px-10">
+    <section id="datenschutz" class="bg-back py-20 to-border min-h-screen flex px-10">
       <div class="max-w-prose mx-auto prose">
         <h1 class="hyphens-auto">Datenschutz&shy;erklärung</h1>
         <p>
-          Wir möchten Sie darüber informieren, dass wir als Anbieter dieser Website verpflichtet sind, Ihnen
-          gemäß der EU-Datenschutzgrundverordnung (DSGVO) zu erklären, welche Informationen wir sammeln und
-          wie wir sie verwenden.
+          Mit dieser Erklärung informieren wir Sie gemäß der EU-Datenschutz-Grundverordnung (DSGVO) darüber,
+          welche personenbezogenen Daten wir beim Besuch dieser Website verarbeiten und wofür wir sie
+          verwenden.
         </p>
-        <h2>Wer sind wir?</h2>
-        <p>Wir sind ein Team von drei Softwareentwicklern, die zusammenarbeiten. Unsere Kontaktdaten sind:</p>
-        <p>Entwickler 1: Ferhat Aram</p>
-        <p>Entwickler 2: Yusuf Aran</p>
-        <p>Entwickler 3: Ömer Aran</p>
-        <h2>Was sammeln wir?</h2>
+
+        <h2>Verantwortliche</h2>
         <p>
-          Wir sammeln die von Ihnen eingegebenen Daten in unserem Kontaktformular. Diese Daten umfassen Ihren
-          Namen und Ihre E-Mail-Adresse.
+          Verantwortlich für die Datenverarbeitung auf dieser Website sind gemeinsam:
         </p>
-        <h2>Wofür verwenden wir die Daten?</h2>
         <p>
-          Wir verwenden die von Ihnen bereitgestellten Daten nur, um Ihre Anfrage zu bearbeiten und Ihnen zu
-          antworten. Wir verwenden die Daten nicht für Marketingzwecke oder zur Werbung.
+          Ferhat Aram<br />
+          Yusuf Aran<br />
+          Ömer Aran
         </p>
-        <h2>Datenweitergabe an externe Dienstleister</h2>
         <p>
-          Wir teilen Ihre Daten nur mit externen Dienstleistern, die für die Bearbeitung Ihrer Anfrage
-          benötigt werden. Wir holen die Einwilligung der Nutzer ein, bevor wir ihre Daten weitergeben.
+          E-Mail: <a class="underline-offset-4" href="mailto:hello@a3-team.de">hello@a3-team.de</a><br />
+          Anschriften und Telefonnummern finden Sie im <a class="underline-offset-4" href="/impressum"
+            >Impressum</a
+          >.
         </p>
+
+        <h2>Hosting und Server-Logfiles</h2>
+        <p>
+          Diese Website wird bei Netlify, Inc. (USA) gehostet. Beim Aufruf der Website verarbeitet der Hoster
+          in unserem Auftrag technisch notwendige Zugriffsdaten in Server-Logfiles, insbesondere IP-Adresse,
+          Datum und Uhrzeit des Zugriffs, aufgerufene Seite, Referrer-URL sowie Browser- und
+          Betriebssystemangaben. Diese Daten sind erforderlich, um die Website auszuliefern und ihre
+          Sicherheit und Stabilität zu gewährleisten. Rechtsgrundlage ist unser berechtigtes Interesse an
+          einem sicheren und zuverlässigen Betrieb der Website (Art. 6 Abs. 1 lit. f DSGVO).
+        </p>
+        <p>
+          Dabei können Daten in die USA übermittelt werden. Die Übermittlung erfolgt auf Grundlage des
+          Angemessenheitsbeschlusses der EU-Kommission (EU-U.S. Data Privacy Framework), soweit der Anbieter
+          darunter zertifiziert ist, im Übrigen auf Grundlage von Standardvertragsklauseln (Art. 46 Abs. 2
+          lit. c DSGVO).
+        </p>
+
+        <h2>Kontaktformular</h2>
+        <p>
+          Wenn Sie uns über das Kontaktformular schreiben, verarbeiten wir Ihre E-Mail-Adresse und den Inhalt
+          Ihrer Nachricht. Wir verwenden diese Daten ausschließlich, um Ihre Anfrage zu bearbeiten und Ihnen
+          zu antworten, nicht für Werbung oder Marketing. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO,
+          soweit Ihre Anfrage auf den Abschluss eines Vertrags gerichtet ist, im Übrigen unser berechtigtes
+          Interesse an der Beantwortung von Anfragen (Art. 6 Abs. 1 lit. f DSGVO).
+        </p>
+        <p>
+          Das Formular wird technisch über unseren Hoster Netlify (Netlify Forms) bereitgestellt. Ihre
+          Eingaben werden dort in unserem Auftrag gespeichert und an uns weitergeleitet. Für die Übermittlung
+          in die USA gelten die Angaben im Abschnitt „Hosting und Server-Logfiles“.
+        </p>
+
         <h2>Terminvereinbarung (Calendly)</h2>
         <p>
           Zur Terminbuchung nutzen wir einen externen Link zu Calendly (Calendly LLC, USA). Keine Einbettung –
           vor Ihrem Klick findet keine Datenübermittlung statt. Bei Nutzung verarbeitet Calendly die von Ihnen
           eingegebenen Daten (z.&nbsp;B. Name, E-Mail, Terminangaben). Rechtsgrundlage: berechtigtes Interesse
           an effizienter Terminorganisation (Art. 6 Abs. 1 lit. f DSGVO), ggf. Art. 6 Abs. 1 lit. b DSGVO bei
-          Vertragsanbahnung. Datenschutzerklärung: <a
+          Vertragsanbahnung. Dabei werden Daten in die USA übermittelt; die Übermittlung erfolgt auf Grundlage
+          des EU-U.S. Data Privacy Framework, soweit der Anbieter darunter zertifiziert ist, im Übrigen auf
+          Grundlage von Standardvertragsklauseln. Datenschutzerklärung: <a
             href="https://calendly.com/privacy"
             target="_blank"
             rel="noopener noreferrer">https://calendly.com/privacy</a
           >.
         </p>
-        <h2>Rechte der Nutzer</h2>
+
+        <h2>Cookies und lokaler Speicher</h2>
         <p>
-          Sie haben das Recht, auf Auskunft, Berichtigung, Löschung und Widerspruch zu Ihren Daten zu
-          verlangen. Sie haben auch das Recht, Datenübertragbarkeit zu verlangen und Ihre Einwilligung zur
-          Datenverarbeitung jederzeit zu widerrufen.
+          Diese Website verwendet keine Cookies und keine Analyse- oder Tracking-Dienste. Wir speichern
+          lediglich Ihre Auswahl des Farbschemas (hell/dunkel) im lokalen Speicher Ihres Browsers (Local
+          Storage), damit die Darstellung bei Ihrem nächsten Besuch erhalten bleibt. Diese Information
+          verbleibt auf Ihrem Gerät und wird nicht an uns übertragen. Die Speicherung ist für die von Ihnen
+          gewünschte Darstellung erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).
         </p>
-        <h2>Zweckbindung</h2>
+
+        <h2>Speicherdauer</h2>
         <p>
-          Wir verarbeiten Ihre Daten nur für die Zwecke, die in dieser Datenschutzerklärung angegeben sind.
-          Nachdem der Zweck der Datenverarbeitung entfallen ist, werden Ihre Daten gelöscht.
+          Wir verarbeiten Ihre Daten nur für die in dieser Datenschutzerklärung genannten Zwecke. Anfragen
+          über das Kontaktformular löschen wir, sobald Ihr Anliegen abschließend bearbeitet ist und keine
+          gesetzlichen Aufbewahrungspflichten entgegenstehen.
         </p>
+
+        <h2>Ihre Rechte</h2>
+        <p>
+          Sie haben das Recht auf Auskunft über Ihre bei uns gespeicherten Daten (Art. 15 DSGVO), auf
+          Berichtigung (Art. 16 DSGVO), Löschung (Art. 17 DSGVO), Einschränkung der Verarbeitung (Art. 18
+          DSGVO) und Datenübertragbarkeit (Art. 20 DSGVO). Soweit wir Daten auf Grundlage berechtigter
+          Interessen verarbeiten, können Sie der Verarbeitung widersprechen (Art. 21 DSGVO). Eine erteilte
+          Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen.
+        </p>
+        <p>
+          Außerdem haben Sie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde über die Verarbeitung
+          Ihrer personenbezogenen Daten zu beschweren (Art. 77 DSGVO).
+        </p>
+
         <h2>Kontakt</h2>
         <p>
           Für Fragen oder Beschwerden hinsichtlich der Datenschutzpraktiken können Sie uns per E-Mail unter
           <a class="underline-offset-4" href="mailto:hello@a3-team.de">hello@a3-team.de</a>
           kontaktieren.
         </p>
+
+        <p>Stand: November 2026</p>
       </div>
     </section>
   </Main>
